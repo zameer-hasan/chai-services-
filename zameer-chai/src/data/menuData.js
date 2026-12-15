@@ -1,0 +1,176 @@
+export const DELIVERY_ZONES = [
+  { id: 'indiranagar', name: 'Indiranagar 100ft Rd', eta: '7 mins', hub: 'Hub #1 · 0.8 km away' },
+  { id: 'koramangala', name: 'Koramangala 4th Block', eta: '8 mins', hub: 'Hub #2 · 1.1 km away' },
+  { id: 'bandra', name: 'Bandra West · Pali Hill', eta: '9 mins', hub: 'Hub #4 · 1.3 km away' },
+  { id: 'jubilee', name: 'Jubilee Hills · Rd 36', eta: '10 mins', hub: 'Hub #3 · 1.5 km away' },
+];
+
+export const CATEGORIES = [
+  { id: 'all', label: 'All Menu' },
+  { id: 'signature', label: 'Signature Chais' },
+  { id: 'specialty', label: 'Specialty & Kahwa' },
+  { id: 'snacks', label: 'Bun Maska & Snacks' },
+  { id: 'flasks', label: 'Home & Party Flasks' },
+];
+
+export const MENU_ITEMS = [
+  {
+    id: 'zameer-masala',
+    name: "Zameer's Royal Masala Chai",
+    category: 'signature',
+    price: 49,
+    prepMins: 3,
+    rating: '4.9',
+    badge: 'Bestseller',
+    customizable: true,
+    image: '/images/hero-chai.jpg',
+    description:
+      'Slow-simmered Assam CTC leaves with hand-pounded green cardamom, Malabar black pepper, cinnamon, and crushed fresh ginger in a clay kulhad.',
+    tags: ['82°C Hot', 'Hand-Pounded Spice'],
+  },
+  {
+    id: 'adrak-elaichi',
+    name: 'Kadak Adrak Elaichi Chai',
+    category: 'signature',
+    price: 45,
+    prepMins: 3,
+    rating: '4.8',
+    badge: 'Morning Pick',
+    customizable: true,
+    image: '/images/adrak-bun.jpg',
+    description:
+      'Bold, brisk tea brewed with freshly grated heirloom ginger and fragrant green cardamom pods. Built for mornings and late-night focus.',
+    tags: ['Extra Zing', 'Zero Premix'],
+  },
+  {
+    id: 'irani-dum',
+    name: 'Old-City Irani Dum Chai',
+    category: 'signature',
+    price: 59,
+    prepMins: 4,
+    rating: '4.9',
+    badge: 'Rich & Velvety',
+    customizable: true,
+    image: '/images/hero-chai.jpg',
+    description:
+      'Reduced mawa-style creamy milk folded into double-steeped tea decoction for an unforgettable velvety finish.',
+    tags: ['Slow-Reduced Milk', '200ml'],
+  },
+  {
+    id: 'kashmiri-noon',
+    name: 'Kashmiri Rose Pink Chai',
+    category: 'specialty',
+    price: 79,
+    prepMins: 4,
+    rating: '4.9',
+    badge: 'Artisanal',
+    customizable: true,
+    image: '/images/kashmiri-chai.jpg',
+    description:
+      'Pastel rose pink tea aerated the traditional way, topped with crushed emerald pistachios, Kashmiri saffron, and edible rose petals.',
+    tags: ['Pistachio & Saffron', 'Limited Batch'],
+  },
+  {
+    id: 'saffron-kahwa',
+    name: 'Pampore Saffron Kahwa',
+    category: 'specialty',
+    price: 85,
+    prepMins: 3,
+    rating: '4.8',
+    badge: 'Caffeine Light',
+    customizable: true,
+    image: '/images/kashmiri-chai.jpg',
+    description:
+      'Golden green-tea infusion brewed with pure Pampore saffron threads, toasted almond slivers, cloves, and wild honey.',
+    tags: ['Antioxidant Rich', 'Honey Sweetened'],
+  },
+  {
+    id: 'bun-maska',
+    name: 'Toasted Irani Bun Maska',
+    category: 'snacks',
+    price: 55,
+    prepMins: 2,
+    rating: '4.9',
+    badge: 'Pair with Chai',
+    customizable: false,
+    image: '/images/adrak-bun.jpg',
+    description:
+      'Pillow-soft sweet milk bun lightly griddled on cast iron and generously slathered with whipped white cultured butter and a hint of cardamom sugar.',
+    tags: ['Freshly Griddled', 'Veg'],
+  },
+  {
+    id: 'osmania-pack',
+    name: 'Bakery Osmania Biscuits (6 pcs)',
+    category: 'snacks',
+    price: 65,
+    prepMins: 1,
+    rating: '4.8',
+    badge: 'Crisp & Salty-Sweet',
+    customizable: false,
+    image: '/images/adrak-bun.jpg',
+    description:
+      'Melt-in-the-mouth butter cookies with a classic sweet-and-salty balance baked fresh every 2 hours at our micro-kitchen.',
+    tags: ['Fresh Batch', 'Dunkable'],
+  },
+  {
+    id: 'samosa-trio',
+    name: 'Punjabi Mini Samosa Trio',
+    category: 'snacks',
+    price: 75,
+    prepMins: 3,
+    rating: '4.7',
+    badge: 'Hot & Flaky',
+    customizable: false,
+    image: '/images/adrak-bun.jpg',
+    description:
+      'Three golden, flaky pastry triangles stuffed with cumin-roasted potatoes and green peas, served with tamarind-date and mint chutneys.',
+    tags: ['2 Chutneys Included', 'Crisp'],
+  },
+  {
+    id: 'family-flask-500',
+    name: 'Family Thermal Chai Flask (500 ml)',
+    category: 'flasks',
+    price: 179,
+    prepMins: 4,
+    rating: '5.0',
+    badge: 'Serves 4 · 4 Kulhads',
+    customizable: true,
+    image: '/images/hero-chai.jpg',
+    description:
+      'Piping hot Masala or Adrak Chai sealed in a food-grade insulated flask with 4 clay kulhads, stirrers, and extra ginger-sugar sachets.',
+    tags: ['Stays 80°C for 90m', 'Best Value'],
+  },
+  {
+    id: 'chai-party-1000',
+    name: 'House Party Mega Flask (1 Litre)',
+    category: 'flasks',
+    price: 329,
+    prepMins: 5,
+    rating: '4.9',
+    badge: 'Serves 8 · 8 Kulhads',
+    customizable: true,
+    image: '/images/hero-chai.jpg',
+    description:
+      'Full litre of your favorite Zameer Chai brew plus 8 handcrafted kulhads and 4 complimentary Osmania biscuits.',
+    tags: ['Free 4 Biscuits', 'Group Favorite'],
+  },
+];
+
+export const CUSTOM_OPTIONS = {
+  vessel: [
+    { id: 'kulhad', label: 'Clay Kulhad', extra: 0, note: 'Earthy aroma' },
+    { id: 'glass', label: '2x Cutting Glasses', extra: 15, note: 'Shareable' },
+    { id: 'paper-thermos', label: 'Spill-Lock Cup', extra: 0, note: 'Desk friendly' },
+  ],
+  sugar: [
+    { id: 'zero', label: 'No Sugar' },
+    { id: 'light', label: 'Light Sweet' },
+    { id: 'regular', label: 'Classic Sweet' },
+    { id: 'kadak-sweet', label: 'Extra Sweet' },
+  ],
+  strength: [
+    { id: 'classic', label: 'Balanced Brew' },
+    { id: 'kadak', label: 'Kadak Patti (Strong)' },
+    { id: 'extra-adrak', label: 'Extra Crushed Adrak' },
+  ],
+};
