@@ -28,7 +28,9 @@ export default function HeroSection({ selectedZone, onQuickOrderMasala }) {
 
           <h1 className="mt-6 font-display text-4xl font-bold tracking-tight text-cream-50 sm:text-5xl lg:text-6xl leading-[1.08]">
             Piping hot kettle chai at home in{' '}
-            <span className="italic text-saffron-400">10 minutes.</span>
+            <span className="font-script text-5xl font-normal text-saffron-400 sm:text-6xl lg:text-7xl">
+              10 minutes.
+            </span>
           </h1>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-cream-200/90 sm:text-lg">

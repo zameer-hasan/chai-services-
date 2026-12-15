@@ -22,7 +22,7 @@ export default function Navbar({
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <span className="font-display text-lg font-bold tracking-tight text-chai-950 sm:text-xl">
+              <span className="font-display text-xl font-bold italic tracking-tight text-chai-950 sm:text-2xl">
                 Zameer Chai
               </span>
               <span className="hidden rounded-full bg-cardamom-500/15 px-2 py-0.5 text-[11px] font-semibold text-cardamom-700 sm:inline-block">
